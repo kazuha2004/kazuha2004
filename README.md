@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Priyanshu Shukla
 
-### Full-Stack Software Developer | Python · Django · Next.js · AI/ML · REST APIs
+### Software Engineer | Python · Django · Next.js · REST APIs · Full-Stack Development
 
 [![Profile Views](https://komarev.com/ghpvc/?username=kazuha2004&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/kazuha2004)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/priyanshu-shukla-dev)
@@ -16,6 +16,8 @@
 
 <img align="right" alt="coding" width="380" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
 
+- 💼 **Software Engineer** at **Red Rhymes Consulting** *(Sep 2026 – Present)*
+
 - 🔭 Currently working on **[AI Interviewer](https://github.com/kazuha2004)** & **[Kazuha Closet](https://kazuhacloset.com)**
 
 - 🌱 Currently learning **Next.js, OpenAI API & advanced Django REST Framework**
@@ -28,7 +30,9 @@
 
 - 🏪 **Founder** of [Kazuha Closet](https://kazuhacloset.com) — live anime-themed e-commerce
 
-- ⚡ Certified by **Anthropic · IBM · Deloitte**
+- 🎓 B.Tech in Information Technology, PSIT Kanpur *(CGPA 8.2/10)*
+
+- 📍 Kanpur, India
 
 - 📫 Reach me at **priyanshushukla0608@gmail.com**
 
@@ -40,10 +44,10 @@
 
 | Project | Tech Stack | Highlights |
 |---|---|---|
-| 🤖 [AI Interviewer](https://github.com/kazuha2004) | Python, Django, Next.js, OpenAI API, MongoDB | Role-specific AI questions, NLP feedback, JWT auth |
-| ✅ [TaskFlow Manager](https://github.com/kazuha2004) | Next.js, Django, MongoDB, Tailwind CSS | Kanban board, drag-and-drop, 40% efficiency boost |
-| 👁️ [LumiFace Attendance](https://github.com/kazuha2004/FACE_RECOGNITION_ATTENDANCE_SYSTEM) | Python, OpenCV, MySQL, LBPH | 500+ faces/day, 75%+ accuracy, **Patent filed** |
-| 🛍️ [Kazuha Closet](https://kazuhacloset.com) | Next.js, Django REST, MongoDB, Node.js | Live e-commerce, 30% engagement uplift |
+| 🤖 [AI Interviewer](https://github.com/kazuha2004) | Python, Django, Next.js, OpenAI API, MongoDB | Role-specific questions from resume & JD, AI feedback scoring, JWT auth |
+| ✅ [TaskFlow Manager](https://github.com/kazuha2004) | Next.js, Django, MongoDB, REST API | Drag-and-drop Kanban board, role-based authorization, JWT auth |
+| 👁️ [LumiFace Attendance](https://github.com/kazuha2004/FACE_RECOGNITION_ATTENDANCE_SYSTEM) | Python, OpenCV, Tkinter, MySQL, LBPH | 75% accuracy, 300+ students, 15 min → 2 min, **Patent filed** |
+| 🛍️ [Kazuha Closet](https://kazuhacloset.com) | Next.js, Django REST, MongoDB, Node.js | Live e-commerce, cart, checkout & payments, JWT auth |
 
 ---
 
@@ -52,8 +56,8 @@
 <p align="left">
   <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>&nbsp;
+  <a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>&nbsp;
   <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>&nbsp;
   <a href="https://nextjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="nextjs" width="40" height="40"/></a>&nbsp;
   <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>&nbsp;
   <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>&nbsp;
@@ -63,12 +67,18 @@
   <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>&nbsp;
   <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>&nbsp;
   <a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a>&nbsp;
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>&nbsp;
-  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>&nbsp;
   <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>&nbsp;
   <a href="https://postman.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
 </p>
+
+**Also:** Django REST Framework · JWT Auth · OpenAI API · Hostinger · GoDaddy (domains & DNS) · Google Workspace (business email, MX setup)
+
+---
+
+### 🏅 Certifications
+
+- Salesforce Trailhead — **Agentblazer Champion (2025)** · 39 badges, 12,200+ points
+- Django Web Framework · MongoDB Database Management
 
 ---
 
