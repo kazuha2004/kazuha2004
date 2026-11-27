@@ -36,8 +36,6 @@
 
 - 📫 Reach me at **priyanshushukla0608@gmail.com**
 
-- 📄 [My Resume](https://drive.google.com/file/d/13X9SjsDNBsfetqCPz_FwAgXQew_9j3Be/view?usp=sharing) &nbsp;|&nbsp; 📝 [Cover Letter](https://drive.google.com/file/d/1snORPNZYwGGdxgF_ke8FDkM4a_y__0Nf/view?usp=sharing)
-
 ---
 
 ### 🚀 Featured Projects
